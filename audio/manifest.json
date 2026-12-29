@@ -1,0 +1,30 @@
+{
+ "sfx": [
+  "place1",
+  "place2",
+  "place3",
+  "light1",
+  "light2",
+  "mark1",
+  "mark2",
+  "remove1",
+  "remove2",
+  "satisfy1",
+  "satisfy2",
+  "conflict1",
+  "refuse1",
+  "stuck1",
+  "win",
+  "undo1",
+  "undo2",
+  "restart1",
+  "hint1",
+  "star",
+  "coin1",
+  "tap1",
+  "tap2",
+  "open"
+ ],
+ "music": "music",
+ "music_s": 134.19
+}
